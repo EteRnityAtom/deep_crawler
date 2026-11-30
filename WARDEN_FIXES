@@ -1,0 +1,7 @@
+Warden-reviewed deep-crawler tree (canonical source for Warden rebuilds)
+- crawl results saved before post-crawl probes
+- hostname-only scope matching (ports ignored)
+- HTTP method probe opt-in (--method-probe)
+- base href resolved per document
+- bounded hidden-parameter discovery (--param-max-endpoints)
+- target accepted before flags
